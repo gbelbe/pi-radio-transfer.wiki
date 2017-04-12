@@ -1,4 +1,4 @@
-##File treatment flow:
+# File slicing and zipping workflow:
 
 
 **Tools: Zfec create erasure coding:** 
