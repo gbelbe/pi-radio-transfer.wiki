@@ -1,0 +1,13 @@
+Very good article, especially for Raspberry pi3
+http://www.oodlestechnologies.com/blogs/Record-Audio-on-Raspberry-Pi-3-using-audio-sound-card
+
+Remember to restart (unplug+replug) the pi after resin has updated/started the container, as restarting the container won't change OS configurations (Audio Card)
+
+Note: 
+for industrialisation purposes:
+- added a conf file on the repo "alsa-base.conf"
+- modified the Dockerfile witth the following line:
+
+# Copy alsa-conf file to etc dir to setup usb audio sound card as default
+COPY ./alsa-base.conf /etc/modprobe.d/alsa-base.conf
+
