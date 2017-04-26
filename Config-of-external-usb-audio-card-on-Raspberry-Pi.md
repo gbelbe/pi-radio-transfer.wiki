@@ -8,6 +8,6 @@ for industrialisation purposes:
 - added a conf file on the repo "alsa-base.conf"
 - modified the Dockerfile witth the following line:
 
-# Copy alsa-conf file to etc dir to setup usb audio sound card as default
-COPY ./alsa-base.conf /etc/modprobe.d/alsa-base.conf
+      # Copy alsa-conf file to etc dir to setup usb audio sound card as default
+      COPY ./alsa-base.conf /etc/modprobe.d/alsa-base.conf
 
