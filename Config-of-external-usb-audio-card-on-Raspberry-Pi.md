@@ -12,5 +12,6 @@ for industrialisation purposes:
       COPY ./alsa-base.conf /etc/modprobe.d/alsa-base.conf
 
 Test audio file:
-      sudo wget http://www.freespecialeffects.co.uk/soundfx/sirens/police_s.wav
-      
+      wget http://www.freespecialeffects.co.uk/soundfx/sirens/police_s.wav      
+      sudo aplay police_s.wav
+
