@@ -11,3 +11,6 @@ for industrialisation purposes:
       # Copy alsa-conf file to etc dir to setup usb audio sound card as default
       COPY ./alsa-base.conf /etc/modprobe.d/alsa-base.conf
 
+Test audio file:
+      sudo wget http://www.freespecialeffects.co.uk/soundfx/sirens/police_s.wav
+      
