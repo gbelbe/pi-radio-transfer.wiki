@@ -26,5 +26,5 @@ SSH to your local device, directly in the App Docker container
 
 SSH to your local device, but go in the HOST OS (for exemple to check logs or any config on the local OS)
 
-       sudo resin local ssh f340127.local --host
+       sudo resin local ssh --host
 
