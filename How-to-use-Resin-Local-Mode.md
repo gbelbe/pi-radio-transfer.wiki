@@ -9,6 +9,7 @@ For **security reasons, Resin developped two versions of their OS**, one with lo
 go on your [resin dashboard](https://dashboard.resin.io), click on Download ResinOS and select the latest dev OS images and flash it with [etcher.io](http://etcher.io). (do it only for your "development device", the rest should stay on the "production OS image".
 
 Update your resin CLI to make sure it has the "local" functionalities:
+
       npm i -g resin-cli.
  
 
@@ -16,11 +17,14 @@ Update your resin CLI to make sure it has the "local" functionalities:
 
 Note: Local commands should be done with root access (sudo)
 Scan your network to discover visible devices:
+
       sudo resin local scan
 
 SSH to your local device, directly in the App Docker container
+
       sudo resin local ssh
 
 SSH to your local device, but go in the HOST OS (for exemple to check logs or any config on the local OS)
+
        sudo resin local ssh f340127.local --host
 
