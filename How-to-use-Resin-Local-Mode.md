@@ -20,11 +20,16 @@ Scan your network to discover visible devices:
 
       sudo resin local scan
 
-SSH to your local device, directly in the App Docker container
+In case you can't see your device with a "local scan", you can access it directly with the local ip address
+      sudo resin local ssh your-device-local-ip-address
+
+SSH to your local device, directly in the App Docker container (if you don't specify an IP address it will try to scan to find it)
 
       sudo resin local ssh
 
 SSH to your local device, but go in the HOST OS (for exemple to check logs or any config on the local OS)
 
        sudo resin local ssh --host
+
+
 
